@@ -1,0 +1,16 @@
+{
+  "title": "Satellite water labels and recorded storage at Sau and Susqueda, Catalonia, 2022–2024",
+  "upload_type": "dataset",
+  "creators": [{"name": "Taza Research", "type": "organizational"}],
+  "version": "v1.0.0",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "keywords": ["Spain", "Catalonia", "Sau", "Susqueda", "River Ter", "reservoir storage", "remote sensing", "Landsat", "Global Surface Water", "missing observations", "Taza Research"],
+  "description": "<p>The satellite window around Sau had more cells marked as water on the July maps of 2022, 2023 and 2024. The Catalan Water Agency reported higher storage at Susqueda on all 93 July dates. Even the lowest daily volume at Susqueda exceeded the highest at Sau within each of those months. In July 2024 the maps showed 5,329 water cells around Sau and 4,562 around Susqueda. Their mean stored volumes were 59.1 and 88.8 million cubic metres respectively.</p><p>We compare every month in 2022–2024. Six map pairs have full coverage. Fourteen more give a strict order under every assignment of the unobserved cells. In nine months the map count order differs from the storage order, in eleven it agrees and in sixteen the order is unresolved. These groups cover 275, 337 and 484 daily storage comparisons respectively. A monthly classification describes a fixed rectangle. It cannot establish precise reservoir area, depth, storage or climate trends. The comparison does not measure satellite errors.</p><p>The release includes 36 monthly records, 1,096 daily comparisons, 66 sensitivity checks, two lossless classification extracts, a dated source response from ACA, an offline interactive page, figures in English, Catalan and Spanish, code and validation tests. <a href=\"https://taza.ae/research/satellite/ter-reservoirs/\">Explore the maps and compare daily readings</a>.</p><p>CC BY 4.0 covers original Taza Research analysis, text and graphic design only. Original software under MIT. EC JRC/Google, Global Surface Water 1.5. Landsat imagery courtesy of the U.S. Geological Survey. Contains modified Copernicus data (2022–2024). Generalitat de Catalunya. Departament de Territori, Habitatge i Transició Ecològica. Agència Catalana de l’Aigua (ACA), gn9e-3qhr. Updated 28 December 2026. Source material retains its own terms. The <a href=\"https://web.gencat.cat/ca/generalitat/dades-indicadors/dades-obertes/llicencies\">Catalan open information licence</a> applies to the ACA records. No sublicence is granted. See NOTICE.md and LICENSE.</p>",
+  "related_identifiers": [
+    {"identifier":"https://taza.ae/research/satellite/ter-reservoirs/","relation":"isDescribedBy"},
+    {"identifier":"https://global-surface-water.appspot.com/download","relation":"isDerivedFrom","resource_type":"dataset"},
+    {"identifier":"https://analisi.transparenciacatalunya.cat/Medi-Ambient/Quantitat-d-aigua-als-embassaments-de-les-Conques-/gn9e-3qhr/about_data","relation":"isDerivedFrom","resource_type":"dataset"},
+    {"identifier":"10.1038/nature20584","relation":"references"}
+  ]
+}

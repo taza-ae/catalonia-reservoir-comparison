@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite Taza Research for the comparison and credit the Catalan Water Agency, Generalitat de Catalunya, EC JRC/Google, USGS and Copernicus as specified in NOTICE.md. CC BY 4.0 covers the original analysis, text and design only. Source records retain their original terms."
+title: "Satellite water labels and recorded storage at Sau and Susqueda, Catalonia, 2022–2024"
+type: dataset
+authors:
+  - name: "Taza Research"
+    website: "https://taza.ae/research/"
+version: "1.0.0"
+url: "https://taza.ae/research/satellite/ter-reservoirs/"
+repository-code: "https://github.com/taza-ae/catalonia-reservoir-comparison"
+abstract: "We compare two 480 by 320 cell satellite windows with daily reservoir records for Sau and Susqueda in Catalonia, Spain. July is the only calendar month with complete satellite coverage of both windows in all three years. Sau had more observed water cells in each July. Susqueda had higher storage on all 93 corresponding dates. The archive covers all 36 months and 1,096 dates and separates missing observations from recorded counts."
+license: CC-BY-4.0
+keywords: ["Spain", "Catalonia", "Sau", "Susqueda", "River Ter", "reservoir storage", "remote sensing", "Landsat", "Global Surface Water", "missing observations", "Taza Research"]

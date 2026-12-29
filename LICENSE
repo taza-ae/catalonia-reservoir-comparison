@@ -1,0 +1,51 @@
+Sau and Susqueda | Rights by component
+
+1. Original Taza Research work
+
+Taza Research makes its original calculations, explanatory text and
+graphic design available under Creative Commons Attribution 4.0
+International (CC BY 4.0). Include the licence link, provider credits
+and source notices and identify any changes.
+https://creativecommons.org/licenses/by/4.0/
+
+2. Underlying material
+
+The licences in sections 1 and 3 do not cover ACA records, the original
+satellite classifications, imagery or provider marks.
+
+Generalitat de Catalunya. Departament de Territori, Habitatge i Transició
+Ecològica. Agència Catalana de l’Aigua (ACA), gn9e-3qhr.
+Updated 28 December 2026. The Llicència oberta d’ús d’informació –
+Catalunya applies to the ACA records, including src/aca.csv and the
+daily source observations in the interactive page. Taza does not grant
+a sublicence. Obtain reuse rights from the provider.
+https://web.gencat.cat/ca/generalitat/dades-indicadors/dades-obertes/llicencies
+
+EC JRC/Google, Global Surface Water v1.5. Landsat imagery courtesy of the
+U.S. Geological Survey. Contains modified Copernicus data (2022–2024).
+The classifications in src/*.rle and the page retain the original terms.
+https://global-surface-water.appspot.com/download
+
+See NOTICE.md for complete credits, sources and processing details.
+
+3. Original code
+
+Python, JavaScript and the HTML template code use the MIT licence.
+Embedded editorial material and observations retain their own terms.
+
+MIT License
+
+Copyright (c) 2026 Taza (https://taza.ae)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the Software without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit
+persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the
+Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

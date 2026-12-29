@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="es" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="t desc" font-family="Helvetica Neue,Arial,sans-serif">
+<title id="t">¿Dónde había más píxeles de agua?</title><desc id="desc">Susqueda tenía más volumen los 1.096 días. Hay más píxeles de agua en la ventana de Sau en nueve meses y en la de Susqueda en once. Dieciséis meses sin un resultado claro.</desc>
+<rect width="1200" height="1200" fill="white"/>
+<svg class="taza-mast" lang="es" xmlns="http://www.w3.org/2000/svg" width="1200" height="81" viewBox="0 0 1200 81" style="display:block;direction:ltr" role="img" aria-label="taza.ae · Taza Research · Landsat  ·  Cataluña  ·  2022–2024 · AGUA">
+ <rect width="1200" height="81" fill="#0E2A33"/><svg x="36" y="9" width="63" height="63" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="#0E2A33"/><g transform="translate(28.00 25.84) scale(0.72)"><g fill="none" stroke="#E4572E" stroke-width="19" stroke-linecap="round"><path d="M68 116C58 146 28 142 25 164C23 181 45 184 45 169"/><path d="M88 126C87 152 64 160 66 179C68 192 85 189 82 178"/><path d="M132 116C142 146 172 142 175 164C177 181 155 184 155 169"/><path d="M112 126C113 152 136 160 134 179C132 192 115 189 118 178"/></g><circle cx="100" cy="80" r="56" fill="#E4572E"/><path d="M45 60Q100 40 155 60L158 80Q100 61 42 80Z" fill="#FFFFFF"/><ellipse cx="79" cy="101" rx="12" ry="12.5" fill="#FFF3E6"/><ellipse cx="121" cy="101" rx="12" ry="12.5" fill="#FFF3E6"/><rect x="71" y="98" width="16" height="7" rx="3.5" fill="#0E2A33"/><rect x="113" y="98" width="16" height="7" rx="3.5" fill="#0E2A33"/><path d="M89 120Q100 128 111 120" fill="none" stroke="#0E2A33" stroke-width="4" stroke-linecap="round"/></g></svg>
+ <text data-mast="logo" x="105" y="53" letter-spacing="-1.5" style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:43px;font-weight:750;fill:#FFF">taza.<tspan style="fill:#E4572E">ae</tspan></text>
+ <path d="M267 16V65" stroke="#446169" stroke-width="1.5"/>
+ <g text-anchor="start" direction="ltr">
+ <text data-mast="title" x="293" y="36"  style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:26px;font-weight:650;fill:#FFF">Taza Research</text>
+ <text data-mast="detail" x="293" y="63"  style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:21px;font-weight:450;fill:#B8D9D5">Landsat  ·  Cataluña  ·  2022–2024</text></g>
+ <text data-mast="label" x="1150" y="49" text-anchor="end" letter-spacing="1.8" style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:21px;font-weight:650;fill:#F2F6F4">AGUA</text></svg>
+
+<text x="48" y="145" font-size="49" font-weight="750" fill="#0E2A33" text-anchor="start" letter-spacing="-1.2">¿Dónde había más píxeles de agua?</text>
+<text x="49" y="186" font-size="25" font-weight="530" fill="#46616B" text-anchor="start" letter-spacing="0">Susqueda registró más agua almacenada en cada uno de los 1.096 días.</text>
+<text x="389" y="241" font-size="28" font-weight="700" fill="#0E2A33" text-anchor="middle" letter-spacing="0">2022</text>
+<text x="695" y="241" font-size="28" font-weight="700" fill="#0E2A33" text-anchor="middle" letter-spacing="0">2023</text>
+<text x="1001" y="241" font-size="28" font-weight="700" fill="#0E2A33" text-anchor="middle" letter-spacing="0">2024</text>
+<text x="49" y="283" font-size="22" font-weight="650" fill="#0E2A33" text-anchor="start" letter-spacing="0">Enero</text>
+<rect x="240" y="257" width="298" height="37" fill="#F1F3F3" rx="6"/>
+<text x="389" y="283" font-size="22" font-weight="640" fill="#46616B" text-anchor="middle" letter-spacing="0">Sin determinar</text>
+<rect x="546" y="257" width="298" height="37" fill="#F1F3F3" rx="6"/>
+<text x="695" y="283" font-size="22" font-weight="640" fill="#46616B" text-anchor="middle" letter-spacing="0">Sin determinar</text>
+<rect x="852" y="257" width="298" height="37" fill="#F1F3F3" rx="6"/>
+<text x="1001" y="283" font-size="22" font-weight="640" fill="#46616B" text-anchor="middle" letter-spacing="0">Sin determinar</text>
+<text x="49" y="325" font-size="22" font-weight="650" fill="#0E2A33" text-anchor="start" letter-spacing="0">Febrero</text>
+<rect x="240" y="299" width="298" height="37" fill="#F1F3F3" rx="6"/>
+<text x="389" y="325" font-size="22" font-weight="640" fill="#46616B" text-anchor="middle" letter-spacing="0">Sin determinar</text>
+<rect x="546" y="299" width="298" height="37" fill="#F1F3F3" rx="6"/>
+<text x="695" y="325" font-size="22" font-weight="640" fill="#46616B" text-anchor="middle" letter-spacing="0">Sin determinar</text>
+<rect x="852" y="299" width="298" height="37" fill="#F1F3F3" rx="6"/>
+<text x="1001" y="325" font-size="22" font-weight="640" fill="#46616B" text-anchor="middle" letter-spacing="0">Sin determinar</text>
+<text x="49" y="367" font-size="22" font-weight="650" fill="#0E2A33" text-anchor="start" letter-spacing="0">Marzo</text>
+<rect x="240" y="341" width="298" height="37" fill="#F1F3F3" rx="6"/>
+<text x="389" y="367" font-size="22" font-weight="640" fill="#46616B" text-anchor="middle" letter-spacing="0">Sin determinar</text>
+<rect x="546" y="341" width="298" height="37" fill="#E7F2FC" rx="6"/>
+<text x="695" y="367" font-size="22" font-weight="640" fill="#1D5FA3" text-anchor="middle" letter-spacing="0">Susqueda</text>
+<rect x="852" y="341" width="298" height="37" fill="#E7F2FC" rx="6"/>
+<text x="1001" y="367" font-size="22" font-weight="640" fill="#1D5FA3" text-anchor="middle" letter-spacing="0">Susqueda</text>
+<text x="49" y="409" font-size="22" font-weight="650" fill="#0E2A33" text-anchor="start" letter-spacing="0">Abril</text>
+<rect x="240" y="383" width="298" height="37" fill="#FDE7D8" rx="6"/>
+<text x="389" y="409" font-size="22" font-weight="640" fill="#B84018" text-anchor="middle" letter-spacing="0">Sau</text>
+<rect x="546" y="383" width="298" height="37" fill="#E7F2FC" rx="6"/>
+<text x="695" y="409" font-size="22" font-weight="640" fill="#1D5FA3" text-anchor="middle" letter-spacing="0">Susqueda</text>
+<rect x="852" y="383" width="298" height="37" fill="#E7F2FC" rx="6"/>
+<text x="1001" y="409" font-size="22" font-weight="640" fill="#1D5FA3" text-anchor="middle" letter-spacing="0">Susqueda</text>
+<text x="49" y="451" font-size="22" font-weight="650" fill="#0E2A33" text-anchor="start" letter-spacing="0">Mayo</text>
+<rect x="240" y="425" width="298" height="37" fill="#FDE7D8" rx="6"/>
+<text x="389" y="451" font-size="22" font-weight="640" fill="#B84018" text-anchor="middle" letter-spacing="0">Sau</text>
+<rect x="546" y="425" width="298" height="37" fill="#E7F2FC" rx="6"/>
+<text x="695" y="451" font-size="22" font-weight="640" fill="#1D5FA3" text-anchor="middle" letter-spacing="0">Susqueda</text>
+<rect x="852" y="425" width="298" height="37" fill="#F1F3F3" rx="6"/>
+<text x="1001" y="451" font-size="22" font-weight="640" fill="#46616B" text-anchor="middle" letter-spacing="0">Sin determinar</text>
+<text x="49" y="493" font-size="22" font-weight="650" fill="#0E2A33" text-anchor="start" letter-spacing="0">Junio</text>
+<rect x="240" y="467" width="298" height="37" fill="#FDE7D8" rx="6"/>
+<text x="389" y="493" font-size="22" font-weight="640" fill="#B84018" text-anchor="middle" letter-spacing="0">Sau</text>
+<circle cx="268" cy="485" r="7" fill="#B84018" stroke="none" stroke-width="0"/>
+<rect x="546" y="467" width="298" height="37" fill="#F1F3F3" rx="6"/>
+<text x="695" y="493" font-size="22" font-weight="640" fill="#46616B" text-anchor="middle" letter-spacing="0">Sin determinar</text>
+<rect x="852" y="467" width="298" height="37" fill="#FDE7D8" rx="6"/>
+<text x="1001" y="493" font-size="22" font-weight="640" fill="#B84018" text-anchor="middle" letter-spacing="0">Sau</text>
+<text x="49" y="535" font-size="22" font-weight="650" fill="#0E2A33" text-anchor="start" letter-spacing="0">Julio</text>
+<rect x="240" y="509" width="298" height="37" fill="#FDE7D8" rx="6"/>
+<text x="389" y="535" font-size="22" font-weight="640" fill="#B84018" text-anchor="middle" letter-spacing="0">Sau</text>
+<circle cx="268" cy="527" r="7" fill="#B84018" stroke="none" stroke-width="0"/>
+<rect x="546" y="509" width="298" height="37" fill="#FDE7D8" rx="6"/>
+<text x="695" y="535" font-size="22" font-weight="640" fill="#B84018" text-anchor="middle" letter-spacing="0">Sau</text>
+<circle cx="574" cy="527" r="7" fill="#B84018" stroke="none" stroke-width="0"/>
+<rect x="852" y="509" width="298" height="37" fill="#FDE7D8" rx="6"/>
+<text x="1001" y="535" font-size="22" font-weight="640" fill="#B84018" text-anchor="middle" letter-spacing="0">Sau</text>
+<circle cx="880" cy="527" r="7" fill="#B84018" stroke="none" stroke-width="0"/>
+<text x="49" y="577" font-size="22" font-weight="650" fill="#0E2A33" text-anchor="start" letter-spacing="0">Agosto</text>
+<rect x="240" y="551" width="298" height="37" fill="#F1F3F3" rx="6"/>
+<text x="389" y="577" font-size="22" font-weight="640" fill="#46616B" text-anchor="middle" letter-spacing="0">Sin determinar</text>
+<rect x="546" y="551" width="298" height="37" fill="#FDE7D8" rx="6"/>
+<text x="695" y="577" font-size="22" font-weight="640" fill="#B84018" text-anchor="middle" letter-spacing="0">Sau</text>
+<circle cx="574" cy="569" r="7" fill="#B84018" stroke="none" stroke-width="0"/>
+<rect x="852" y="551" width="298" height="37" fill="#E7F2FC" rx="6"/>
+<text x="1001" y="577" font-size="22" font-weight="640" fill="#1D5FA3" text-anchor="middle" letter-spacing="0">Susqueda</text>
+<circle cx="880" cy="569" r="7" fill="#1D5FA3" stroke="none" stroke-width="0"/>
+<text x="49" y="619" font-size="22" font-weight="650" fill="#0E2A33" text-anchor="start" letter-spacing="0">Septiembre</text>
+<rect x="240" y="593" width="298" height="37" fill="#E7F2FC" rx="6"/>
+<text x="389" y="619" font-size="22" font-weight="640" fill="#1D5FA3" text-anchor="middle" letter-spacing="0">Susqueda</text>
+<rect x="546" y="593" width="298" height="37" fill="#FDE7D8" rx="6"/>
+<text x="695" y="619" font-size="22" font-weight="640" fill="#B84018" text-anchor="middle" letter-spacing="0">Sau</text>
+<rect x="852" y="593" width="298" height="37" fill="#E7F2FC" rx="6"/>
+<text x="1001" y="619" font-size="22" font-weight="640" fill="#1D5FA3" text-anchor="middle" letter-spacing="0">Susqueda</text>
+<text x="49" y="661" font-size="22" font-weight="650" fill="#0E2A33" text-anchor="start" letter-spacing="0">Octubre</text>
+<rect x="240" y="635" width="298" height="37" fill="#E7F2FC" rx="6"/>
+<text x="389" y="661" font-size="22" font-weight="640" fill="#1D5FA3" text-anchor="middle" letter-spacing="0">Susqueda</text>
+<rect x="546" y="635" width="298" height="37" fill="#E7F2FC" rx="6"/>
+<text x="695" y="661" font-size="22" font-weight="640" fill="#1D5FA3" text-anchor="middle" letter-spacing="0">Susqueda</text>
+<rect x="852" y="635" width="298" height="37" fill="#E7F2FC" rx="6"/>
+<text x="1001" y="661" font-size="22" font-weight="640" fill="#1D5FA3" text-anchor="middle" letter-spacing="0">Susqueda</text>
+<text x="49" y="703" font-size="22" font-weight="650" fill="#0E2A33" text-anchor="start" letter-spacing="0">Noviembre</text>
+<rect x="240" y="677" width="298" height="37" fill="#F1F3F3" rx="6"/>
+<text x="389" y="703" font-size="22" font-weight="640" fill="#46616B" text-anchor="middle" letter-spacing="0">Sin determinar</text>
+<rect x="546" y="677" width="298" height="37" fill="#F1F3F3" rx="6"/>
+<text x="695" y="703" font-size="22" font-weight="640" fill="#46616B" text-anchor="middle" letter-spacing="0">Sin determinar</text>
+<rect x="852" y="677" width="298" height="37" fill="#F1F3F3" rx="6"/>
+<text x="1001" y="703" font-size="22" font-weight="640" fill="#46616B" text-anchor="middle" letter-spacing="0">Sin determinar</text>
+<text x="49" y="745" font-size="22" font-weight="650" fill="#0E2A33" text-anchor="start" letter-spacing="0">Diciembre</text>
+<rect x="240" y="719" width="298" height="37" fill="#F1F3F3" rx="6"/>
+<text x="389" y="745" font-size="22" font-weight="640" fill="#46616B" text-anchor="middle" letter-spacing="0">Sin determinar</text>
+<rect x="546" y="719" width="298" height="37" fill="#F1F3F3" rx="6"/>
+<text x="695" y="745" font-size="22" font-weight="640" fill="#46616B" text-anchor="middle" letter-spacing="0">Sin determinar</text>
+<rect x="852" y="719" width="298" height="37" fill="#F1F3F3" rx="6"/>
+<text x="1001" y="745" font-size="22" font-weight="640" fill="#46616B" text-anchor="middle" letter-spacing="0">Sin determinar</text>
+<circle cx="60" cy="793" r="7" fill="#0E2A33" stroke="none" stroke-width="0"/>
+<text x="82" y="800" font-size="21" font-weight="530" fill="#0E2A33" text-anchor="start" letter-spacing="0">Cobertura total. Si hay un nombre sin punto, los datos que faltan no pueden cambiar el resultado.</text>
+<rect x="48" y="827" width="1104" height="127" fill="#EEF5F3" rx="14"/>
+<text x="232" y="867" font-size="22" font-weight="650" fill="#B84018" text-anchor="middle" letter-spacing="0">Sau lidera en el mapa</text>
+<text x="232" y="918" font-size="26" font-weight="710" fill="#0E2A33" text-anchor="middle" letter-spacing="-0.5">9 meses  ·  275 días</text>
+<rect x="416" y="849" width="1" height="85" fill="#CADBD9" rx="0"/>
+<text x="600" y="867" font-size="22" font-weight="650" fill="#1D5FA3" text-anchor="middle" letter-spacing="0">Susqueda lidera</text>
+<text x="600" y="918" font-size="26" font-weight="710" fill="#0E2A33" text-anchor="middle" letter-spacing="-0.5">11 meses  ·  337 días</text>
+<rect x="784" y="849" width="1" height="85" fill="#CADBD9" rx="0"/>
+<text x="968" y="867" font-size="22" font-weight="650" fill="#46616B" text-anchor="middle" letter-spacing="0">Datos insuficientes</text>
+<text x="968" y="918" font-size="26" font-weight="710" fill="#0E2A33" text-anchor="middle" letter-spacing="-0.5">16 meses  ·  484 días</text>
+<text x="49" y="989" font-size="20" font-weight="520" fill="#46616B" text-anchor="start" letter-spacing="0">Cada mapa mensual cubre dos ventanas fijas alrededor de los embalses. Los días son registros de volumen.</text>
+<text x="49" y="1019" font-size="20" font-weight="520" fill="#46616B" text-anchor="start" letter-spacing="0">Una clasificación por satélite indica agua en superficie. No mide la profundidad.</text>
+<rect x="48" y="1045" width="1104" height="1" fill="#CADBD9" rx="0"/>
+<text x="49" y="1076" font-size="21" font-weight="660" fill="#0E2A33" text-anchor="start" letter-spacing="0">Taza Research  ·  taza.ae/research/satellite/ter-reservoirs/  ·  Análisis y diseño CC BY 4.0</text>
+<text x="49" y="1106" font-size="18" font-weight="510" fill="#46616B" text-anchor="start" letter-spacing="0">EC JRC/Google. Global Surface Water 1.5. Landsat imagery courtesy of the U.S. Geological Survey.</text>
+<text x="49" y="1130" font-size="18" font-weight="510" fill="#46616B" text-anchor="start" letter-spacing="0">Contains modified Copernicus data (2022–2024). Los datos de origen conservan su licencia.</text>
+<text x="49" y="1154" font-size="18" font-weight="510" fill="#46616B" text-anchor="start" letter-spacing="0">Generalitat de Catalunya. Departament de Territori, Habitatge i Transició Ecològica. Agència Catalana de l’Aigua (ACA).</text>
+<text x="49" y="1178" font-size="18" font-weight="510" fill="#46616B" text-anchor="start" letter-spacing="0">gn9e-3qhr  ·  Actualización del 28 de diciembre de 2026  ·  Llicència oberta d’ús d’informació – Catalunya</text>
+</svg>

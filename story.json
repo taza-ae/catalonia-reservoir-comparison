@@ -1,0 +1,80 @@
+{
+  "id": "ter-reservoirs",
+  "category": "Satellite lab",
+  "title": "More blue around Sau in July, more water stored at Susqueda",
+  "dek": "In three July maps of Catalonia, the window around Sau had more water pixels. Susqueda held more water in all 93 daily records. We checked every month from 2022 to 2024 to see when the two measures agreed.",
+  "period": "January 2022 to December 2024",
+  "stat": "93 of 93",
+  "unit": "July dates with higher recorded storage at Susqueda despite more water pixels around Sau on each July map",
+  "question": "Which reservoir held more water?",
+  "alt": "In July 2024 the window around Sau had 5,329 water pixels and the Susqueda window 4,562. Recorded storage averaged 59.1 and 88.8 million cubic metres respectively.",
+  "caption": "The same 480 by 320 cells are shown for each site in every month. The blue shapes mark water labels in a rectangle around each reservoir. These windows can also include nearby water.",
+  "sections": [
+    {
+      "title": "Two answers on the same river",
+      "paragraphs": [
+        "Follow the River Ter east across Catalonia in northeastern Spain. The first of these reservoirs is Sau. The next is Susqueda. In July 2024, the satellite map around Sau had 767 more cells marked as water than the one around Susqueda.",
+        "The Catalan Water Agency’s measurements put Susqueda ahead on all 31 dates. Storage averaged 88.8 million cubic metres at Susqueda and 59.1 million at Sau. That gave Susqueda about 50% more stored water.",
+        "Advance the map to August. Susqueda now has more blue cells too, 4,750 against 4,133. The order on the map has switched. The order in the storage records has stayed the same."
+      ]
+    },
+    {
+      "title": "Why the July comparison matters",
+      "paragraphs": [
+        "July was the only calendar month with complete satellite coverage of both windows in all three years. On all three July maps, the count was higher around Sau. On all 93 July dates, the recorded volume was higher at Susqueda.",
+        "A monthly map does not tell us exactly which day to match to a storage reading. There is a useful check. In each July, even Susqueda’s lowest daily volume was above Sau’s highest. The gap between those extremes was 25.88 million cubic metres in 2022, 13.45 million in 2023 and 13.35 million in 2024."
+      ]
+    },
+    {
+      "title": "When a map cannot settle the question",
+      "paragraphs": [
+        "In August 2022 the map recorded 5,652 water cells around Sau and 5,533 around Susqueda. Sau had a lead of 119 water cells. But 556 cells in the Susqueda window had no observation. If just 120 of them were water, Susqueda would move ahead. We leave the order open.",
+        "In April 2022 the same test gives an answer. Sau had 6,874 water cells. Susqueda had 6,236 and 138 missing cells. Even at its upper bound of 6,374, Susqueda would still have fewer. The test only covers missing observations. It cannot correct a misclassified pixel."
+      ]
+    },
+    {
+      "title": "A third number changes the question again",
+      "paragraphs": [
+        "On 5 July 2024, Sau was 42.4% full and Susqueda 35.8% full in the agency’s records. But the volumes were 70.04 and 83.46 million cubic metres respectively. A higher percentage means a larger fraction of that reservoir’s own capacity.",
+        "For a story about visible water, show the map and its missing observations. For how much was stored, look up the volume. For how full each reservoir was, use its reported percentage. A map of the surface cannot tell you how deep the water was."
+      ]
+    }
+  ],
+  "method": "We compared two fixed windows on the original 0.00025° Global Surface Water grid, each 480 columns by 320 rows. We counted cells labelled water and kept missing cells separate. For storage, we used the Catalan Water Agency’s daily volume associated with the recorded level. One cubic hectometre is one million cubic metres.",
+  "limits": "The rectangles are study windows. They do not trace reservoir boundaries. The cell counts may include rivers, smaller water bodies or other features. No part of this comparison measures a satellite error rate, depth, usable water, drinking water security, river flow or a climate trend.",
+  "credit": "Taza Research. EC JRC/Google. Landsat imagery courtesy of the U.S. Geological Survey. Contains modified Copernicus data (2022–2024). Generalitat de Catalunya. Departament de Territori, Habitatge i Transició Ecològica. Agència Catalana de l’Aigua (ACA), gn9e-3qhr. Updated 28 December 2026.",
+  "sources": [
+    {
+      "name": "EC JRC/Google · Global Surface Water 1.5, Monthly History",
+      "url": "https://global-surface-water.appspot.com/download"
+    },
+    {
+      "name": "Generalitat de Catalunya · Agència Catalana de l’Aigua, daily reservoir records",
+      "url": "https://analisi.transparenciacatalunya.cat/Medi-Ambient/Quantitat-d-aigua-als-embassaments-de-les-Conques-/gn9e-3qhr/about_data"
+    },
+    {
+      "name": "ACA · Reservoirs and dams in Catalonia",
+      "url": "https://aca.gencat.cat/ca/laigua/infraestructures/preses-i-embassaments"
+    },
+    {
+      "name": "ACA · Reservoir station catalogue and coordinates",
+      "url": "https://aplicacions.aca.gencat.cat/sdim2/apirest/catalog?componentType=embassament"
+    },
+    {
+      "name": "ACA · Open monitoring data and catalogue guide",
+      "url": "https://aca.gencat.cat/ca/laigua/consulta-de-dades/dades-obertes/dades-obertes-temps-real"
+    },
+    {
+      "name": "Institut Cartogràfic i Geològic de Catalunya · Reference map of both reservoirs",
+      "url": "https://geoserveis.icgc.cat/servei/catalunya/topografia-250000/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=topografia-250000&STYLES=&FORMAT=image/png&SRS=EPSG:4326&BBOX=2.25,41.90,2.63,42.06&WIDTH=980&HEIGHT=550"
+    },
+    {
+      "name": "Pekel et al. · Global Surface Water method, Nature (2016)",
+      "url": "https://doi.org/10.1038/nature20584"
+    },
+    {
+      "name": "Generalitat de Catalunya · Open information licence",
+      "url": "https://web.gencat.cat/ca/generalitat/dades-indicadors/dades-obertes/llicencies"
+    }
+  ]
+}

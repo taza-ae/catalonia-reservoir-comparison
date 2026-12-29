@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>@@title@@ | Taza Research</title><meta name="description" content="@@dek@@">
+<link rel="canonical" href="@@url@@">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Taza Research"><meta property="og:title" content="@@title@@">
+<meta property="og:description" content="@@dek@@"><meta property="og:url" content="@@url@@"><meta property="og:image" content="@@url@@main.png">
+<meta property="og:image:width" content="2400"><meta property="og:image:height" content="2400">
+<meta property="og:image:alt" content="@@alt@@"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">@@schema@@</script>
+<style>
+[hidden]{display:none!important}*{box-sizing:border-box}html{--ink:#0e2a33;--green:#00776f;--pale:#edf4f2;--muted:#46616b;--rust:#b84018;--line:#ccdcda;--lime:#d5f5e8}
+body{margin:auto;font:18px/1.55 "Helvetica Neue",Arial,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+a{color:#056960;text-underline-offset:4px}a:hover{color:var(--rust)}:focus-visible{outline:3px solid #3747A4;outline-offset:4px}p,h1,h2,h3{margin:0}
+header{background:var(--ink)}header svg{display:block;width:100%;height:auto}header a{display:block;max-width:1200px;margin:auto}
+main,footer{max-width:1200px;margin:auto;padding-inline:min(4.1%,48px)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:9px 25px;padding:17px 0;border-bottom:1px solid var(--line);flex-wrap:wrap;font-size:16px}
+nav a{text-decoration:none}nav a:first-child{font-weight:670}.links{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.hero{padding:36px 0 28px}.tag{text-transform:uppercase;letter-spacing:.11em;font-size:14px;font-weight:730;color:var(--rust)}
+h1{font-size:clamp(34px,5.45vw,68px);max-width:1050px;line-height:1.02;letter-spacing:-.045em;text-wrap:balance;margin:14px 0 18px}
+.hero p{max-width:930px;color:var(--muted);font-size:clamp(20px,2.25vw,26px);line-height:1.35}
+h2{font-size:clamp(26px,3.2vw,38px);line-height:1.11;letter-spacing:-.035em;text-wrap:balance;margin:29px 0 15px}
+h3{font-size:23px;line-height:1.2;letter-spacing:-.022em}small,.note,footer,figcaption{font-size:15px;line-height:1.45;color:var(--muted)}
+#lab{padding:23px 0 18px;border-block:1px solid var(--line)}
+button,a.action{border:1px solid #9fbcb6;background:white;color:#10443e;font-size:16px;font-weight:640;cursor:pointer;text-decoration:none;padding:10px 14px;border-radius:8px;line-height:1.25;font-family:inherit}
+button:hover,a.action:hover{background:var(--pale);color:var(--ink)}button[aria-pressed=true],.primary{background:var(--ink);border-color:var(--ink);color:white}
+:root{--blue:#215da0;--sky:#e8f2fc;--sand:#fcebdd;--grey:#ecf0f1}
+.skip{position:absolute;top:-10em;background:white;color:var(--ink);padding:12px}.skip:focus{top:0}
+.flex{display:flex;align-items:center;flex-wrap:wrap;gap:8px;justify-content:space-between}.controls{display:flex;gap:7px;align-items:center}
+select{color:var(--ink);background:white;border:1px solid #9fbcb6;padding:10px 8px;border-radius:8px;min-height:44px;font:650 18px/1.2 "Helvetica Neue",Arial,sans-serif}
+#lab h2{margin:0}#lab h3{margin:0;font-size:23px;line-height:1.15}
+#steps{margin:16px 0;display:flex;flex-wrap:wrap;gap:7px}#steps button{font-size:15px}
+button:disabled{opacity:.5;cursor:default}
+.maps,.columns,.spread{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.maps section{border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.maps h3{padding:16px 18px 12px}.map{position:relative}
+canvas{display:block;width:100%;height:auto;aspect-ratio:1.34;image-rendering:pixelated}
+.map span{position:absolute;left:50%;top:50%;background:white;transform:translate(-50%,-50%);padding:6px 8px;border-radius:6px;color:var(--muted);line-height:1.2;font-size:16px;font-weight:650;text-align:center;white-space:nowrap}
+dl,dd{margin:0}dl{padding:5px 18px 12px}
+dl div{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0 5px;border-bottom:1px solid var(--line);padding:7px 0}
+dl div:last-child{border-bottom:none}dt{font-size:16px;line-height:1.25;color:var(--muted)}dd{font-size:18px;font-weight:710;letter-spacing:-.015em}
+dl div:first-child dd,dl div:last-child dd{font-size:24px}dl div:first-child dd{color:var(--blue)}
+.legend{display:flex;flex-wrap:wrap;align-items:center;gap:5px 18px;font-size:15px;line-height:1.3;color:var(--muted);margin-top:13px}
+.legend i{display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-right:5px;border-radius:3px}
+#result,.box{background:var(--pale);padding:17px 20px;border-radius:12px;margin-top:16px}
+#lead{font-weight:690;letter-spacing:-.025em;font-size:23px;line-height:1.26}#reason{font-size:17px;color:var(--muted);margin-top:7px}#volume{font-weight:560;margin-top:8px}
+details{margin-top:14px;border:1px solid var(--line);padding:15px 19px;border-radius:12px}
+summary{font-weight:680;cursor:pointer;line-height:1.32}details label{display:flex;align-items:center;gap:20px;margin:18px 0 4px}
+#date{font-weight:650;white-space:nowrap}input[type=range]{min-width:70px;min-height:32px;width:100%;accent-color:var(--green)}
+table{width:100%;border-collapse:collapse;font-size:17px}td,th{padding:9px 4px;border-bottom:1px solid var(--line);text-align:right}th{font-size:16px;font-weight:620;color:var(--muted)}
+th:first-child,td:first-child{text-align:left}td{font-weight:640}table+p{margin:12px 0 0}
+#calendar-table{table-layout:fixed;font-size:15px;margin-top:6px}#calendar-table th,#calendar-table td{padding:3px 4px;border:0;text-align:center}
+#calendar-table th:first-child{text-align:left;width:54px}
+#calendar-table button{font-size:15px;width:100%;padding:9px 2px;border:2px solid transparent;position:relative}
+#calendar-table .sau{background:var(--sand);color:#913513}
+#calendar-table .susqueda{background:var(--sky);color:var(--blue)}
+#calendar-table .unknown{background:var(--grey);color:#485c64}
+#calendar-table button[aria-pressed=true]{border-color:var(--ink)}
+#calendar-table .full::before{content:"●";font-size:10px;margin-right:4px;vertical-align:2px}
+#calendar-table button:hover{box-shadow:inset 0 0 0 1px var(--ink)}
+.spread{grid-template-columns:1.18fr 1fr;gap:38px;align-items:start}.spread>*{min-width:0}
+article p,#methods p,#files p{margin:0 0 14px}
+#totals{font-size:16px}
+#totals td,#totals th{padding:9px 2px}aside h3{margin-top:21px}aside .note{margin-top:14px}
+figure{margin:0}figure img{width:100%;height:auto;display:block;border-radius:8px;border:1px solid var(--line)}figcaption{padding:11px 0}
+.columns{gap:28px}ul{margin:10px 0;padding-inline-start:22px}li{margin-block:6px}
+section[id]{scroll-margin-top:12px}
+#files{margin-top:12px;border-block:1px solid var(--line);padding-bottom:15px}
+#files .links{margin:0 0 14px}.credit{margin:21px 0;background:var(--pale);padding:19px;border-radius:11px;font-size:16px}
+footer{padding-block:12px 36px}
+@media(max-width:990px){.spread{display:block}.spread>aside{max-width:680px;margin:auto}.columns{gap:15px}#lab h2{font-size:30px}}
+@media(max-width:760px){.columns{display:block}#methods .columns{display:block}.columns figure+figure{margin-top:22px}.hero{padding:23px 0}.flex{gap:13px}.hero p{font-size:19px}body{font-size:17px}nav{font-size:15px}.maps{gap:10px}dl{padding:3px 12px 8px}}
+@media(max-width:620px){dl div{display:block}dl dd{font-size:17px}dl div:first-child dd,dl div:last-child dd{font-size:21px}.maps h3{padding:9px 10px}#lab .maps h3{font-size:19px}dt{font-size:14px}#result,details,.box,.credit{padding:13px}#lead{font-size:20px}#reason{font-size:16px}.legend{font-size:14px}
+#steps{display:grid;grid-template-columns:1fr 1fr}#steps button{padding-inline:5px}.controls{width:100%}select{flex:auto;min-width:0}
+#calendar-table td,#calendar-table th{padding:3px 2px}#calendar-table th:first-child{width:42px}
+#calendar-table button{font-size:14px}
+#calendar-table .full::before{position:absolute;top:-3px;left:3px}#totals{font-size:14px}#totals th{font-size:14px}
+details label{gap:12px}th,td{font-size:15px}#daytable th:first-child{max-width:120px}#charts h2{font-size:25px}}
+@media(max-width:395px){#calendar-table button{font-size:13px}.maps{gap:6px}dl{padding:2px 8px 8px}.map span{font-size:14px}dt{font-size:13px}
+#daytable th,#daytable td{font-size:14px;padding-inline:2px}#daytable th:first-child{max-width:100px}#calendar-table th:first-child{width:35px}#calendar-table th{font-size:14px}
+#totals td,#totals th{font-size:13px}.controls button{padding-inline:10px}.links{gap:6px}#steps button{font-size:14px}}
+.july{margin:18px 0 28px;background:#f0f5f5;border-radius:14px;padding:14px}.july caption{text-align:left;font-weight:680;margin-bottom:6px}.july p{margin:12px 0 0}.july td{font-size:18px}.july small{display:block;font-size:15px;white-space:nowrap}@media(max-width:395px){.july{padding:11px 7px}.july small{font-size:13px}.july td{font-size:16px}}
+@media(max-width:700px){header a{display:block;overflow:hidden}header svg.taza-mast{width:171%;max-width:none}header [data-mast=label]{display:none}}
+</style></head>
+<body><a class="skip" href="#main">Skip to the study</a>
+<header><a href="https://taza.ae/research/">@@mast@@</a></header>
+<main id="main"><nav aria-label="Satellite research"><a href="https://taza.ae/research/satellite/">← Satellite studies</a><div class="links"><a href="#year">All months</a> · <a href="#methods">Method</a> · <a href="#files">Tables</a> · <a href="#charts">Graphics</a></div></nav>
+<div class="hero"><div class="tag">Taza Research　 /　 Catalonia, Spain　 /　 2022–2024</div><h1>@@title@@</h1><p>@@dek@@</p></div>
+<noscript><p>The <a href="#charts">graphics</a> and <a href="#files">tables</a> cover both sites without JavaScript.</p></noscript>
+<section id="lab" hidden>
+<div class="flex"><h2>@@question@@</h2>
+<div class="controls"><button id="prev" type="button" aria-label="Previous month">←</button>
+<select id="month" aria-label="Map month">@@options@@</select>
+<button id="next" type="button" aria-label="Next month">→</button></div></div>
+<div id="steps"><button data-month="30">July 2024</button><button data-month="31">August 2024</button><button data-month="7">Missing cells</button><button data-month="3">Partial coverage</button></div>
+<div class="maps">@@panels@@</div>
+<div class="legend"><span><i style="background:#1d5fa3"></i>Water</span><span><i style="background:#dfece5"></i>Other</span><span><i style="background:#a9b4bc"></i>Unobserved</span><span>153,600 cells per window · North up</span></div>
+<div id="result" aria-live="polite" aria-atomic="true"><p id="lead"></p><p id="reason"></p><p id="volume"></p></div>
+<details id="oneday"><summary>Compare volume and percentage full on a single date</summary>
+<label for="day"><span id="date"></span><input type="range" min="1" value="5" max="31" id="day" step="1" aria-label="Day of the selected month"></label>
+<table id="daytable"><thead><tr><th>ACA records</th><th>Sau</th><th>Susqueda</th></tr></thead>
+<tbody><tr><th scope="row">Stored (hm³)</th><td id="dailyA"></td><td id="dailyB"></td></tr>
+<tr><th scope="row">Share of capacity</th><td id="percentA"></td><td id="percentB"></td></tr></tbody></table>
+<p id="one" aria-live="polite"></p>
+<p class="note">The slider changes only the daily records. The satellite maps above cover the selected month. One hm³ is one million cubic metres.</p>
+</details>
+</section>
+<div class="spread"><article>@@sections@@</article>
+<aside><section id="year"><h2>All 36 months</h2>
+<p>Which window had more water cells? The storage records put Susqueda ahead on all <strong>1,096 dates</strong>.</p>
+<table id="calendar-table"><thead><tr><th scope="col">Mo.</th><th scope="col">2022</th><th scope="col">2023</th><th scope="col">2024</th></tr></thead>
+<tbody>@@calendar@@</tbody></table>
+<p class="note">● Both windows fully observed. A name without a dot means the order holds even if every missing cell favours the other side. “Unclear” means the missing cells could change the answer.</p>
+<p class="note" id="jump" hidden>Select any month to see its two maps and daily readings.</p>
+</section>
+<div class="box"><h3 style="margin:0">Do the measures agree?</h3>
+<table id="totals"><thead><tr><th>Higher count</th><th>Months</th><th>Daily records</th></tr></thead><tbody>
+<tr><td>Sau</td><td>9</td><td>275</td></tr>
+<tr><td>Susqueda</td><td>11</td><td>337</td></tr>
+<tr><td>Unclear</td><td>16</td><td>484</td></tr>
+<tr><td>All</td><td>36</td><td>1,096</td></tr></tbody></table>
+<p class="note">The nine months with a different order contain 275 daily storage comparisons. Each day in a month shares the same monthly map. These counts cannot be read as independent daily satellite observations.</p></div>
+<h3>A check using complete maps only</h3>
+<p>Six of 36 months have observations in every cell of both windows. The map and storage orders differ in five of them, covering 154 dates. They agree in August 2024, covering 31 dates.</p>
+<h3>A choice that matters</h3><p>Count only the largest patch connected by shared edges and the result changes in August 2023. Sau drops to 3,517 cells and Susqueda to 3,565. Allow diagonal contact and Sau leads again. All three July comparisons keep their order under both tests.</p>
+</aside></div>
+<section id="charts"><h2>Graphics for publication</h2><div class="columns">
+<figure><a href="main.png"><img src="main.png" loading="lazy" width="2400" height="2400" alt="@@alt@@"></a>
+<figcaption>@@caption@@</figcaption><div class="links"><a class="action" href="main.png" download>July maps ↓</a><a href="main.svg">Vector</a></div></figure>
+<figure><a href="calendar.png"><img src="calendar.png" loading="lazy" width="2400" height="2400" alt="In 9 months Sau had more water pixels. Susqueda led in 11 months. Another 16 had too many missing observations to rank."></a>
+<figcaption>Blue marks months where Susqueda leads on both measures. Orange marks months where the windows and storage records give different answers.</figcaption><div class="links"><a class="action" href="calendar.png" download>Full calendar ↓</a><a href="calendar.svg">Vector</a></div></figure>
+</div></section>
+<section id="methods" class="columns"><div><h2>What the maps measure</h2><p>@@method@@</p>
+<p>The Sau window spans 2.300° to 2.420° E and 41.950° to 42.030° N. The Susqueda window spans 2.425° to 2.545° E and 41.935° to 42.015° N. We checked each against the official station coordinates and Catalonia’s topographic map. The volume station identifiers are CALC000145 at Vilanova de Sau and CALC000158 at Osor.</p>
+<p>Monthly History classifies each observed location as water or other. We use the recorded water count as a lower bound and add every missing cell for the upper bound. We name a leader only if its lower bound exceeds the other window’s upper bound. Fourteen incomplete months pass this test. Of the remaining 16 months, ten lack observations across both windows.</p>
+<p>The grid uses degrees. The windows cover slightly different ground areas. Weighting rows by the cosine of their latitude preserves all six complete comparisons.</p></div>
+<div><h2>What the records measure</h2><p>The Catalan Water Agency reports storage volumes from measured levels. We checked each date in 2022, 2023 and 2024, including 29 February 2024, and averaged all daily volumes within each month. The smallest lead for Susqueda was 1.75 million cubic metres on 21 June 2024.</p>
+<p>We take historical percentages directly from the agency. We never divide old volumes by today’s capacity. Sau’s reported percentage was higher on 126 dates and Susqueda’s on 969. The percentages were equal to the published precision on one date.</p>
+<p>We selected this pair to illustrate how different measures can give different answers. We compared all available months in the three-year release. The July result should not be extrapolated to other seasons or reservoirs.</p>
+<p>@@limits@@</p></div></section>
+<section id="files" class="columns"><div><h2>Check the numbers</h2>
+<div class="links"><a class="action" href="months.csv" download>36 months ↓</a><a class="action" href="daily.csv" download>1,096 dates ↓</a></div>
+<p>The monthly file gives water labels, missing cells and bounds, mean volumes and record counts. The daily file compares storage, fill percentages and that month’s map order. “Unknown” preserves a missing comparison.</p>
+<p class="note">For automatic reading of the two CSV tables and PNG graphics, see the <a href="https://taza.ae/research/press/sources/access.json">file list</a> and <a href="https://taza.ae/terms/#research-feeds">reuse terms</a>. Identify your publication and a contact in the User-Agent header.</p>
+<p id="reuse" class="note">The original calculations, text and design by Taza Research are available under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>. Keep the credits, link the licence and identify changes. Underlying satellite data retain their terms. The <a href="https://web.gencat.cat/ca/generalitat/dades-indicadors/dades-obertes/llicencies">Catalan open information licence</a> governs the ACA records. Taza does not sublicense those records.</p></div>
+<div><h2>Sources</h2><ul>@@sources@@</ul></div></section>
+<p class="credit"><a href="@@url@@">@@title@@</a> @@credit@@ <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 for Taza Research analysis and design</a>.</p>
+</main><footer><a href="https://taza.ae/research/">Taza Research</a>　 /　 <a href="https://taza.ae/research/satellite/">Satellite studies</a></footer>
+<script>@@script@@</script></body></html>

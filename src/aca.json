@@ -1,0 +1,17 @@
+{
+  "source": "Generalitat de Catalunya. Departament de Territori, Habitatge i Transició Ecològica. Agència Catalana de l’Aigua (ACA).",
+  "updated_utc": "2026-12-28T11:00:05Z",
+  "accessed": "2026-12-29",
+  "url": "https://analisi.transparenciacatalunya.cat/resource/gn9e-3qhr.csv?%24select=dia%2Cestaci%2Cvolum_embassat%2Cpercentatge_volum_embassat&%24where=dia+%3E%3D+%272022-01-01T00%3A00%3A00%27+AND+dia+%3C+%272025-01-01T00%3A00%3A00%27+AND+estaci+IN+%28%27Embassament+de+Sau+%28Vilanova+de+Sau%29%27%2C%27Embassament+de+Susqueda+%28Osor%29%27%29&%24order=dia%2Cestaci&%24limit=3000",
+  "metadata_url": "https://analisi.transparenciacatalunya.cat/api/views/gn9e-3qhr",
+  "terms": "https://web.gencat.cat/ca/generalitat/dades-indicadors/dades-obertes/llicencies",
+  "dataset": "Quantitat d’aigua als embassaments de les Conques Internes de Catalunya (dades diàries)",
+  "id": "gn9e-3qhr",
+  "rowsUpdatedAt": 1798455605,
+  "columns": {
+    "dia": "Data en què s’ha pres la mesura",
+    "estaci": "Embassament on s’ha pres la mesura",
+    "percentatge_volum_embassat": "Percentatge de volum d’aigua en relació a la capacitat màxima de l’embassament",
+    "volum_embassat": "Volum d’aigua (hm3) al qual correspon el nivell mesurat"
+  }
+}
