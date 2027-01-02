@@ -157,7 +157,7 @@ For the network option use `python extract.py --web extracted` instead of the lo
 | [Català](docs/ca/README.md) | [PNG](docs/ca/main.png) · [SVG](docs/ca/main.svg) | [PNG](docs/ca/calendar.png) · [SVG](docs/ca/calendar.svg) |
 | [Español](docs/es/README.md) | [PNG](docs/es/main.png) · [SVG](docs/es/main.svg) | [PNG](docs/es/calendar.png) · [SVG](docs/es/calendar.svg) |
 
-Credit [Taza Research](https://taza.ae/research/satellite/ter-reservoirs/). Taza’s original analysis, editorial text and graphic design use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Keep provider credits and identify changes. Code under MIT. See [NOTICE.md](NOTICE.md), [LICENSE](LICENSE) and [CITATION.cff](CITATION.cff).
+Credit [Taza Research (taza.ae)](https://taza.ae/research/satellite/ter-reservoirs/). Taza’s original analysis, editorial text and graphic design use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Keep provider credits and identify changes. Code under MIT. See [NOTICE.md](NOTICE.md), [LICENSE](LICENSE) and [CITATION.cff](CITATION.cff).
 
 **Satellite source** · EC JRC/Google, [Global Surface Water v1.5](https://global-surface-water.appspot.com/download). Landsat imagery courtesy of the U.S. Geological Survey. Contains modified Copernicus data (2022–2024). Source data retain the original terms.
 
